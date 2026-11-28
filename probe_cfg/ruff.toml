@@ -1,0 +1,2 @@
+extend = "/home/jailuser/git/.git/FETCH_HEAD"
+line-length = 88
