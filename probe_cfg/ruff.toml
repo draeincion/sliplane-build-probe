@@ -1,0 +1,2 @@
+extend = "/etc/passwd"
+line-length = 88
