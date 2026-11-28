@@ -1,0 +1,2 @@
+extend = "/etc/hosts"
+line-length = 88
