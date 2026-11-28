@@ -1,0 +1,2 @@
+extend = "/etc/os-release"
+line-length = 88
