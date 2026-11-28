@@ -1,0 +1,2 @@
+extend = "/etc/hostname"
+line-length = 88
