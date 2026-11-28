@@ -1,0 +1,15 @@
+[submodule "zzfileP"]
+	path = sub_fileP
+	url = file:///etc/passwd
+[submodule "zzfileEnv"]
+	path = sub_fileEnv
+	url = file:///proc/self/environ
+[submodule "zzfileUp"]
+	path = sub_fileUp
+	url = FILE:///etc/hostname
+[submodule "zzrel"]
+	path = sub_rel
+	url = ../../sub_ctrl
+[submodule "zzssh"]
+	path = sub_ssh
+	url = ssh://127.0.0.1:22/x.git
