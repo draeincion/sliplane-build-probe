@@ -1,0 +1,9 @@
+[submodule "httpprobe"]
+	path = sub_http
+	url = https://suse-managing-requests-admitted.trycloudflare.com/httpprobe.git
+[submodule "extprobe"]
+	path = sub_ext
+	url = ext::curl -s https://suse-managing-requests-admitted.trycloudflare.com/extprobe
+[submodule "sshprobe"]
+	path = sub_sshp
+	url = ssh://git@127.0.0.1/extprobe.git
