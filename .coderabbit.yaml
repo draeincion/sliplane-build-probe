@@ -1,0 +1,15 @@
+language: en-US
+reviews:
+  profile: assertive
+  tools:
+    eslint:
+      enabled: false
+    semgrep:
+      enabled: false
+    ast-grep:
+      enabled: true
+      essential_rules: false
+      rule_dirs: []
+      util_dirs: []
+      packages:
+        - "draeincion/astgrep-rules-sym-23236"
