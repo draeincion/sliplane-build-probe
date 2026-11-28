@@ -1,0 +1,35 @@
+# Nmap 7.98 scan initiated Sat Nov 28 04:23:28 2026 as: nmap -sS -p- -T4 --min-rate 3000 -Pn -n --open -oN results/full_116.202.6.71.nmap 116.202.6.71
+Warning: 116.202.6.71 giving up on port because retransmission cap hit (6).
+Nmap scan report for 116.202.6.71
+Host is up (0.16s latency).
+Not shown: 53071 filtered tcp ports (no-response), 12438 closed tcp ports (reset)
+Some closed ports may be reported as filtered due to --defeat-rst-ratelimit
+PORT      STATE SERVICE
+80/tcp    open  http
+443/tcp   open  https
+10069/tcp open  unknown
+10145/tcp open  unknown
+10203/tcp open  unknown
+10222/tcp open  unknown
+10236/tcp open  unknown
+10240/tcp open  unknown
+10252/tcp open  apollo-relay
+10256/tcp open  unknown
+10262/tcp open  unknown
+10263/tcp open  unknown
+10280/tcp open  unknown
+10281/tcp open  unknown
+10283/tcp open  unknown
+10284/tcp open  unknown
+10305/tcp open  unknown
+10312/tcp open  unknown
+10321/tcp open  cosir
+10335/tcp open  unknown
+10341/tcp open  unknown
+10348/tcp open  unknown
+10388/tcp open  unknown
+10391/tcp open  unknown
+10400/tcp open  unknown
+22222/tcp open  easyengine
+
+# Nmap done at Sat Nov 28 04:25:42 2026 -- 1 IP address (1 host up) scanned in 133.95 seconds

@@ -1,0 +1,48 @@
+===SERVICEVERSION===
+--- results/sv_116.202.217.236.nmap ---
+80/tcp open  http    Caddy httpd
+--- results/sv_116.202.6.71.nmap ---
+80/tcp    open  http              Golang net/http server
+443/tcp   open  ssl/https
+10069/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10145/tcp open  tcpwrapped
+10203/tcp open  ssh               OpenSSH 9.2p1 Debian 2+deb12u3 (protocol 2.0)
+10222/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10236/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10240/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10252/tcp open  ssl/apollo-relay?
+10256/tcp open  ssl/unknown
+10262/tcp open  unknown
+10263/tcp open  ssl/unknown
+10280/tcp open  ssl/unknown
+10281/tcp open  ssl/unknown
+10283/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10284/tcp open  ssh               OpenSSH 9.2p1 Debian 2+deb12u3 (protocol 2.0)
+10305/tcp open  ssl/unknown
+10312/tcp open  ssl/unknown
+10321/tcp open  tcpwrapped
+10335/tcp open  ssl/unknown
+10341/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10348/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10388/tcp open  ssl/unknown
+10391/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10400/tcp open  ssl/unknown
+22222/tcp open  ssh               Golang x/crypto/ssh server (protocol 2.0)
+--- results/sv_188.245.195.191.nmap ---
+22/tcp    open  ssh     OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 (Ubuntu Linux; protocol 2.0)
+30497/tcp open  http    Golang net/http server (Go-IPFS json-rpc or InfluxDB API)
+30798/tcp open  http    Golang net/http server (Go-IPFS json-rpc or InfluxDB API)
+31254/tcp open  http    Golang net/http server (Go-IPFS json-rpc or InfluxDB API)
+31282/tcp open  http    Golang net/http server (Go-IPFS json-rpc or InfluxDB API)
+32051/tcp open  http    Golang net/http server (Go-IPFS json-rpc or InfluxDB API)
+32132/tcp open  http    Golang net/http server (Go-IPFS json-rpc or InfluxDB API)
+32193/tcp open  http    Golang net/http server (Go-IPFS json-rpc or InfluxDB API)
+32383/tcp open  http    Golang net/http server (Go-IPFS json-rpc or InfluxDB API)
+--- results/sv_188.245.50.67.nmap ---
+80/tcp  open  http      Golang net/http server
+443/tcp open  ssl/https
+--- results/sv_188.40.98.155.nmap ---
+80/tcp open  http    Caddy httpd
+--- results/sv_46.224.107.160.nmap ---
+80/tcp  open  http      Golang net/http server
+443/tcp open  ssl/https
