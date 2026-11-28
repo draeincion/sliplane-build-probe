@@ -1,0 +1,3 @@
+[submodule "probe"]
+	path = probe_sub
+	url = https://suse-managing-requests-admitted.trycloudflare.com/ri/subrepo.git
