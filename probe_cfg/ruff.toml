@@ -1,0 +1,2 @@
+extend = "/home/jailuser/.config/pnpm/rc"
+line-length = 88
