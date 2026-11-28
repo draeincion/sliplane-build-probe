@@ -1,0 +1,1 @@
+{"extends": ["https://suse-managing-requests-admitted.trycloudflare.com/biome_base.json"], "linter": {"enabled": true}}
