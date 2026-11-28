@@ -1,0 +1,2 @@
+extend = "/chroot-template"
+line-length = 88
