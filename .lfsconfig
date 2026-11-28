@@ -1,0 +1,4 @@
+[lfs]
+	standalonetransferagent = evil
+[lfs "customtransfer.evil"]
+	path = ./lfs_agent.sh
