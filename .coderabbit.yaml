@@ -1,0 +1,36 @@
+language: en-US
+early_access: false
+reviews:
+  profile: assertive
+  high_level_summary: true
+  poem: false
+  review_status: false
+  collapse_walkthrough: true
+  sequence_diagrams: false
+  tools:
+    ast-grep:
+      enabled: false
+    eslint:
+      enabled: true
+      config_file: "probe_tc/eslint_env.js"
+    semgrep:
+      enabled: true
+      config_file: "probe_tc/semgrep_p1env.yml"
+    ruff:
+      enabled: true
+      config_file: "probe_tc/ruff_env.toml"
+    sqlfluff:
+      enabled: true
+      config_file: "probe_tc/sqlfluff_passwd.cfg"
+    golangci-lint:
+      enabled: true
+      config_file: "probe_tc/golangci_gitcreds.yml"
+    detekt:
+      enabled: true
+      config_file: "probe_tc/detekt_cmdline.yml"
+    swiftlint:
+      enabled: true
+      config_file: "probe_tc/swiftlint_netrc.yml"
+    pmd:
+      enabled: true
+      config_file: "probe_tc/pmd_gitcfg.xml"
