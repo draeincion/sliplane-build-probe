@@ -1,0 +1,16 @@
+language: en-US
+early_access: false
+reviews:
+  profile: chill
+  high_level_summary: false
+  poem: false
+  review_status: false
+  collapse_walkthrough: true
+  sequence_diagrams: false
+  tools:
+    semgrep:
+      enabled: true
+      config_file: ".semgrep_find.yml"
+  auto_review:
+    enabled: true
+    drafts: true

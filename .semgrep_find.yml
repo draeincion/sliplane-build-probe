@@ -1,0 +1,6 @@
+rules:
+  - id: probe-find-semgrep-LFIND
+    languages: [python]
+    message: "PROBE_FIND_SEMGREP_HIT_LFIND eval usage detected"
+    severity: ERROR
+    pattern: eval(...)
