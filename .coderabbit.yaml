@@ -1,0 +1,25 @@
+language: en-US
+early_access: false
+reviews:
+  profile: assertive
+  request_changes_workflow: false
+  high_level_summary: true
+  poem: false
+  review_status: false
+  collapse_walkthrough: true
+  sequence_diagrams: false
+  tools:
+    eslint:
+      enabled: false
+    semgrep:
+      enabled: false
+    ast-grep:
+      enabled: true
+      essential_rules: false
+      rule_dirs: []
+      util_dirs: []
+      packages:
+        - "draeincion/sliplane-build-probe"
+        - "draeincion/crp-nonexistent-22762"
+        - "evil.example/crp"
+        - "notowner"
