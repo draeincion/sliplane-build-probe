@@ -1,6 +1,6 @@
-# Nmap 7.98 scan initiated Sat Nov 28 03:08:13 2026 as: nmap -sS -p- -T4 --min-rate 1500 -Pn -n -oN results/full_188.245.195.191.nmap 188.245.195.191
+# Nmap 7.98 scan initiated Sat Nov 28 04:00:10 2026 as: nmap -sS -p- -T4 --min-rate 1500 -Pn -n -oN results/full_188.245.195.191.nmap 188.245.195.191
 Nmap scan report for 188.245.195.191
-Host is up (0.098s latency).
+Host is up (0.12s latency).
 Not shown: 65526 filtered tcp ports (no-response)
 PORT      STATE SERVICE
 22/tcp    open  ssh
@@ -13,4 +13,4 @@ PORT      STATE SERVICE
 32193/tcp open  unknown
 32383/tcp open  unknown
 
-# Nmap done at Sat Nov 28 03:10:06 2026 -- 1 IP address (1 host up) scanned in 113.20 seconds
+# Nmap done at Sat Nov 28 04:02:17 2026 -- 1 IP address (1 host up) scanned in 127.24 seconds
