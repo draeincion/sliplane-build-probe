@@ -1,0 +1,2 @@
+extend = "/.npmrc"
+line-length = 88
