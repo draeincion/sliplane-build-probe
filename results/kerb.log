@@ -1,0 +1,8 @@
+===== KRB PORT/REALM =====
+TCP 88 CLOSED TimeoutError
+TCP 464 CLOSED TimeoutError
+UDP88 sent (no response expected)
+===== AS-REP ROAST (no creds) =====
+python3: can't open file '/usr/local/bin/GetNPUsers.py': [Errno 2] No such file or directory
+--- asrep hits ---
+===== BOUNDED KRB PREAUTH SPRAY (<=30) =====

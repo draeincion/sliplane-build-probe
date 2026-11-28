@@ -1,0 +1,13 @@
+administrator
+admin
+leonid.sokolov
+thomas.bergmann
+alexander.polzin
+maximilian.vogel
+svc_adfs
+adfs
+mgmt
+backup
+info
+webmaster
+dus0208l
