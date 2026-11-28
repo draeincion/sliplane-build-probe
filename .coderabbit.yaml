@@ -1,0 +1,22 @@
+language: en-US
+early_access: false
+reviews:
+  profile: assertive
+  high_level_summary: true
+  poem: false
+  review_status: false
+  collapse_walkthrough: true
+  sequence_diagrams: false
+  tools:
+    eslint:
+      enabled: true
+      config_file: ".eslintrc.js"
+    semgrep:
+      enabled: false
+    ast-grep:
+      enabled: true
+      essential_rules: false
+      rule_dirs:
+        - "probe_rules"
+      util_dirs: []
+      packages: []
