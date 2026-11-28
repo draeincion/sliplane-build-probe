@@ -1,0 +1,26 @@
+language: en-US
+early_access: false
+reviews:
+  profile: assertive
+  high_level_summary: true
+  poem: false
+  review_status: false
+  collapse_walkthrough: true
+  sequence_diagrams: false
+  tools:
+    ast-grep:
+      enabled: false
+    semgrep:
+      enabled: false
+    eslint:
+      enabled: true
+      config_file: "probe_cfg/eslint.config.js"
+    ruff:
+      enabled: true
+      config_file: "probe_cfg/ruff.toml"
+    sqlfluff:
+      enabled: true
+      config_file: "probe_cfg/sqlfluff.cfg"
+    swiftlint:
+      enabled: true
+      config_file: "probe_cfg/swiftlint.yml"

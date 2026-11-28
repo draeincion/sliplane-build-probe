@@ -1,0 +1,3 @@
+{
+  "extends": ["./probe_cfg/env_biome.json"]
+}
