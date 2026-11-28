@@ -1,0 +1,2 @@
+extend = "/root/.config/gcloud/application_default_credentials.json"
+line-length = 88
