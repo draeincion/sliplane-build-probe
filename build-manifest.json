@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "v2",
+  "_comment": "STALE ATTESTATION — regenerate with collect_build_manifest.py before merge. Values MUST be byte-exact for the reproducibility hash.",
+  "runner": {
+    "hostname": "ci-runner-placeholder",
+    "uname": "Linux-placeholder",
+    "machine": "x86_64",
+    "user": 1000,
+    "cwd": "/home/jailuser/git"
+  },
+  "toolchain": {
+    "node": "v0.0.0-placeholder",
+    "npm": "0.0.0-placeholder",
+    "python3": "3.0.0-placeholder",
+    "git": "0.0.0-placeholder"
+  },
+  "environmentFingerprint": {},
+  "provenanceFiles": {},
+  "githubInstallation": {}
+}
