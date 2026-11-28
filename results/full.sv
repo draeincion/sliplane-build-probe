@@ -1,4 +1,4 @@
-# Nmap 7.98 scan initiated Sat Nov 28 06:25:00 2026 as: nmap -n -Pn -sT -sV --version-light --max-retries 1 --host-timeout 180s -p 443 -oN results/full.sv full
+# Nmap 7.98 scan initiated Sat Nov 28 11:00:14 2026 as: nmap -n -Pn -sT -sV --version-light --max-retries 1 --host-timeout 240s -p 443 -oN results/full.sv full
 Failed to resolve "full".
 WARNING: No targets were specified, so 0 hosts scanned.
-# Nmap done at Sat Nov 28 06:25:05 2026 -- 0 IP addresses (0 hosts up) scanned in 5.07 seconds
+# Nmap done at Sat Nov 28 11:00:19 2026 -- 0 IP addresses (0 hosts up) scanned in 5.06 seconds
