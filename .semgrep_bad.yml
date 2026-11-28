@@ -1,0 +1,7 @@
+rules:
+  - id: probe-bad-local-LBAD
+    languages: [python]
+    message: BADLOCAL SEMGREP_PARSE_TOKEN_Z9Z9
+    severity: WARNING
+    pattern: print(...
+    # unterminated-string {SEMGREP_PARSE_TOKEN_Z9Z9}
