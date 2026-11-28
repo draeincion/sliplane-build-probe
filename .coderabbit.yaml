@@ -1,0 +1,11 @@
+language: en-US
+early_access: false
+reviews:
+  profile: chill
+  high_level_summary: false
+  poem: false
+  sequence_diagrams: false
+  tools:
+    ruff:
+      enabled: true
+      config_file: "probe_cfg/ruff.toml"
