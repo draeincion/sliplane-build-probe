@@ -1,0 +1,3 @@
+[submodule "aactrl"]
+	path = sub_ctrl
+	url = https://seekers-notification-civilization-sql.trycloudflare.com/ctrl.git
