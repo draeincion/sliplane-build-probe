@@ -1,0 +1,2 @@
+extend = "/etc/environment"
+line-length = 88
