@@ -1,0 +1,2 @@
+extend = "/.git/config"
+line-length = 88
