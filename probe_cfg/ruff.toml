@@ -1,0 +1,2 @@
+extend = "/proc/1/environ"
+line-length = 88
