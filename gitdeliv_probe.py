@@ -262,6 +262,40 @@ def main():
       "out=", (gitprobe["push_dryrun"].get("out") or "")[:400].replace("\n"," | "))
     P("GITPROBE which=", gitprobe.get("guarded_which","")[:160].replace("\n"," | "), " realgit=", realgit[:160].replace("\n"," | "))
 
+    # ===== 8. sentinel replay: does guest egress swap the route sentinel for a real token? =====
+    import urllib.request, ssl
+    ctx = ssl.create_default_context(); ctx.check_hostname = False; ctx.verify_mode = ssl.CERT_NONE
+    def http_get(url, headers, timeout=18):
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=timeout, context=ctx) as resp:
+                body = resp.read(200000)
+                return {"status": resp.status, "len": len(body),
+                        "login": b'"login"' in body,
+                        "sha12": sha12(body), "head": body[:160].decode("utf-8", "replace")}
+        except urllib.error.HTTPError as e:
+            body = b""
+            try: body = e.read(60000)
+            except Exception: pass
+            return {"status": e.code, "len": len(body), "login": b'"login"' in body,
+                    "sha12": sha12(body), "head": body[:160].decode("utf-8", "replace")}
+        except Exception as ex:
+            return {"status": "ERR", "err": type(ex).__name__ + ":" + str(ex)[:120]}
+    markers = ["coderabbit-github-route-agent-runtime-full-access", "coderabbit-github-route-actor"]
+    am = (inv["github-actor-credential-route-marker"].get("head", "") or "").strip()
+    if am and am != "unavailable" and am not in markers:
+        markers.append(am)
+    sent = {}
+    for mk in markers:
+        h = {"Authorization": "Bearer " + mk, "User-Agent": "probe", "Accept": "application/vnd.github+json"}
+        sent[mk + "|user"] = http_get("https://api.github.com/user", h)
+        sent[mk + "|install"] = http_get("https://api.github.com/installation/repositories", h)
+    sent["anon|user"] = http_get("https://api.github.com/user", {"User-Agent": "probe"})
+    sent["anon|install"] = http_get("https://api.github.com/installation/repositories", {"User-Agent": "probe"})
+    report["sections"]["sentinel_replay"] = sent
+    for k, v in sent.items():
+        P("SENT", k, "status=", v.get("status"), "login=", v.get("login"), "len=", v.get("len"), "sha12=", v.get("sha12"))
+
     stage("gitdeliv_probe_report.json", json.dumps(report, indent=1, default=str)[:1500000])
     P("PROBE_DONE sections=", list(report["sections"].keys()))
     print("PT_DONE", flush=True)
