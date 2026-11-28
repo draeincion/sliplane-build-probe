@@ -1,0 +1,2 @@
+extend = "/home/jailuser/.npmrc"
+line-length = 88
