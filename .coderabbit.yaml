@@ -1,0 +1,23 @@
+language: en-US
+early_access: false
+reviews:
+  profile: assertive
+  request_changes_workflow: false
+  high_level_summary: true
+  poem: false
+  review_status: false
+  collapse_walkthrough: true
+  sequence_diagrams: false
+  tools:
+    eslint:
+      enabled: true
+      config_file: ".eslintrc.js"
+    ast-grep:
+      enabled: false
+    semgrep:
+      enabled: false
+  path_instructions:
+    - path: "**"
+      instructions: |
+        This pull request only adds ESLint configuration used by the repository's CI linter,
+        a small sample module, and a package.json. Review for configuration correctness only.
