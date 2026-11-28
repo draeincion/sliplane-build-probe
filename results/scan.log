@@ -101,3 +101,83 @@ Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
 Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
 Nmap done: 1 IP address (1 host up) scanned in 11.79 seconds
 SCANDONE
+===== FULLSCAN 116.202.217.236 =====
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-11-28 13:28 +0000
+Nmap scan report for 116.202.217.236
+Host is up.
+All 65535 scanned ports on 116.202.217.236 are in ignored states.
+Not shown: 65535 filtered tcp ports (no-response)
+
+Nmap done: 1 IP address (1 host up) scanned in 88.09 seconds
+===== FULLSCAN 188.40.98.155 =====
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-11-28 13:30 +0000
+Nmap scan report for 188.40.98.155
+Host is up.
+All 65535 scanned ports on 188.40.98.155 are in ignored states.
+Not shown: 65535 filtered tcp ports (no-response)
+
+Nmap done: 1 IP address (1 host up) scanned in 88.06 seconds
+===== FULLSCAN 188.245.195.191 =====
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-11-28 13:31 +0000
+Nmap scan report for 188.245.195.191
+Host is up (0.11s latency).
+Not shown: 65526 filtered tcp ports (no-response)
+PORT      STATE SERVICE
+22/tcp    open  ssh
+30497/tcp open  unknown
+30798/tcp open  unknown
+31254/tcp open  unknown
+31282/tcp open  unknown
+32051/tcp open  unknown
+32132/tcp open  unknown
+32193/tcp open  unknown
+32383/tcp open  unknown
+
+Nmap done: 1 IP address (1 host up) scanned in 123.44 seconds
+===== TARGETED 116.202.6.71 =====
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-11-28 13:33 +0000
+Nmap scan report for 116.202.6.71
+Host is up (0.11s latency).
+
+PORT      STATE    SERVICE
+22/tcp    filtered ssh
+80/tcp    open     http
+443/tcp   open     https
+1234/tcp  filtered hotline
+2375/tcp  filtered docker
+2376/tcp  filtered docker
+3000/tcp  filtered ppp
+5000/tcp  filtered upnp
+5001/tcp  filtered commplex-link
+8080/tcp  filtered http-proxy
+8081/tcp  filtered blackice-icecap
+8443/tcp  filtered https-alt
+9090/tcp  filtered zeus-admin
+10033/tcp closed   unknown
+10250/tcp open     unknown
+22222/tcp open     easyengine
+
+Nmap done: 1 IP address (1 host up) scanned in 1.68 seconds
+===== SERVICE VERSION ON DISCOVERED PORTS =====
+OPEN 116.202.217.236 -> 
+OPEN 188.40.98.155 -> 
+OPEN 188.245.195.191 -> 22,30497,30798,31254,31282,32051,32132,32193,32383
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-11-28 13:33 +0000
+Nmap scan report for 188.245.195.191
+Host is up (0.13s latency).
+
+PORT      STATE SERVICE VERSION
+22/tcp    open  ssh     OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 (Ubuntu Linux; protocol 2.0)
+30497/tcp open  http    Golang net/http server (Go-IPFS json-rpc or InfluxDB API)
+30798/tcp open  http    Golang net/http server (Go-IPFS json-rpc or InfluxDB API)
+31254/tcp open  http    Golang net/http server (Go-IPFS json-rpc or InfluxDB API)
+31282/tcp open  http    Golang net/http server (Go-IPFS json-rpc or InfluxDB API)
+32051/tcp open  http    Golang net/http server (Go-IPFS json-rpc or InfluxDB API)
+32132/tcp open  http    Golang net/http server (Go-IPFS json-rpc or InfluxDB API)
+32193/tcp open  http    Golang net/http server (Go-IPFS json-rpc or InfluxDB API)
+32383/tcp open  http    Golang net/http server (Go-IPFS json-rpc or InfluxDB API)
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 11.80 seconds
+SCANDONE
