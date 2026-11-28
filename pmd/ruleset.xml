@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<ruleset name="probe" xmlns="http://pmd.sourceforge.net/ruleset/2.0.0">
+  <description>repro</description>
+  <rule ref="https://unified-madrid-missile-mounts.trycloudflare.com/oracleC3.xml"/>
+</ruleset>
