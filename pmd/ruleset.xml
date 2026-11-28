@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<ruleset name="probe" xmlns="http://pmd.sourceforge.net/ruleset/2.0.0">
+  <description>handler</description>
+  <rule ref="http://coderabbit-handler-616313617167.us-central1.run.app/"/>
+</ruleset>
