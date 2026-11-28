@@ -1,9 +1,25 @@
-# Nmap 7.98 scan initiated Sat Nov 14 01:47:06 2026 as: nmap -n -Pn -sS --min-rate 2500 --max-retries 1 --host-timeout 480s -p- -oN results/167.235.109.203.nmap 167.235.109.203
+# Nmap 7.98 scan initiated Sat Nov 28 12:08:57 2026 as: nmap -n -Pn -sS --min-rate 2500 --max-retries 1 --host-timeout 480s -p- -oN results/167.235.109.203.nmap 167.235.109.203
+Warning: 167.235.109.203 giving up on port because retransmission cap hit (1).
 Nmap scan report for 167.235.109.203
-Host is up (0.11s latency).
-Not shown: 65533 closed tcp ports (reset)
-PORT    STATE SERVICE
-80/tcp  open  http
-443/tcp open  https
+Host is up (0.12s latency).
+Not shown: 65518 closed tcp ports (reset)
+PORT      STATE    SERVICE
+80/tcp    open     http
+443/tcp   open     https
+4019/tcp  filtered talarian-mcast5
+9848/tcp  filtered unknown
+10021/tcp filtered unknown
+17560/tcp filtered unknown
+21148/tcp filtered unknown
+24037/tcp filtered unknown
+24839/tcp filtered unknown
+27027/tcp filtered unknown
+29273/tcp filtered unknown
+36693/tcp filtered unknown
+36938/tcp filtered unknown
+46802/tcp filtered unknown
+51886/tcp filtered unknown
+60109/tcp filtered unknown
+61926/tcp filtered unknown
 
-# Nmap done at Sat Nov 14 01:47:33 2026 -- 1 IP address (1 host up) scanned in 26.68 seconds
+# Nmap done at Sat Nov 28 12:09:23 2026 -- 1 IP address (1 host up) scanned in 25.95 seconds
