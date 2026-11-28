@@ -1,0 +1,6 @@
+id: crp-22765-valid
+language: JavaScript
+rule:
+  pattern: CRP22765_SRC
+message: "CRP22765 valid rule matched"
+severity: warning
