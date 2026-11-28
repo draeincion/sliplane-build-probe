@@ -1,0 +1,4 @@
+external-checks-dir:
+  - probe_tc/checks
+external-checks-git:
+  - http://10.64.0.28:4873/notgit.git
