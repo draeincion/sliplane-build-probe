@@ -1,0 +1,11 @@
+language: en-US
+early_access: false
+reviews:
+  profile: chill
+  high_level_summary: false
+  poem: false
+  review_status: false
+  sequence_diagrams: false
+  tools:
+    ruff:
+      enabled: true
