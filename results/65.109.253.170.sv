@@ -1,4 +1,4 @@
-# Nmap 7.98 scan initiated Sat Nov 28 04:21:29 2026 as: nmap -n -Pn -sT -sV --version-light --max-retries 1 --host-timeout 180s -p 80,443,10001,10015,10021,10022,10023,22222 -oN results/65.109.253.170.sv 65.109.253.170
+# Nmap 7.98 scan initiated Sat Nov 28 05:56:57 2026 as: nmap -n -Pn -sT -sV --version-light --max-retries 1 --host-timeout 240s -p 80,443,10001,10015,10021,10022,10023,22222 -oN results/65.109.253.170.sv 65.109.253.170
 Nmap scan report for 65.109.253.170
 Host is up (0.11s latency).
 
@@ -12,10 +12,10 @@ PORT      STATE SERVICE       VERSION
 10023/tcp open  ssl/cefd-vmp?
 22222/tcp open  ssh           Golang x/crypto/ssh server (protocol 2.0)
 1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
-SF-Port10001-TCP:V=7.98%I=2%D=11/28%Time=6B0A56D0%P=x86_64-pc-linux-gnu%r(
+SF-Port10001-TCP:V=7.98%I=2%D=11/28%Time=6B0A6D30%P=x86_64-pc-linux-gnu%r(
 SF:ZendJavaBridge,88,"E\0\0\0\x87SFATAL\0VFATAL\0C0A000\0Munsupported\x20f
 SF:rontend\x20protocol\x200\.0:\x20server\x20supports\x203\.0\x20to\x203\.
 SF:2\0Fbackend_startup\.c\0L707\0RProcessStartupPacket\0\0");
 
 Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
-# Nmap done at Sat Nov 28 04:21:58 2026 -- 1 IP address (1 host up) scanned in 29.31 seconds
+# Nmap done at Sat Nov 28 05:57:27 2026 -- 1 IP address (1 host up) scanned in 29.30 seconds

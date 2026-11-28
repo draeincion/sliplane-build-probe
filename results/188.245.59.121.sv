@@ -1,4 +1,4 @@
-# Nmap 7.98 scan initiated Sat Nov 28 04:19:49 2026 as: nmap -n -Pn -sT -sV --version-light --max-retries 1 --host-timeout 180s -p 22,80,443,22222 -oN results/188.245.59.121.sv 188.245.59.121
+# Nmap 7.98 scan initiated Sat Nov 28 05:55:07 2026 as: nmap -n -Pn -sT -sV --version-light --max-retries 1 --host-timeout 240s -p 22,80,443,22222 -oN results/188.245.59.121.sv 188.245.59.121
 Nmap scan report for 188.245.59.121
 Host is up (0.098s latency).
 
@@ -10,4 +10,4 @@ PORT      STATE SERVICE    VERSION
 Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
 
 Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
-# Nmap done at Sat Nov 28 04:19:56 2026 -- 1 IP address (1 host up) scanned in 6.65 seconds
+# Nmap done at Sat Nov 28 05:55:14 2026 -- 1 IP address (1 host up) scanned in 6.66 seconds
