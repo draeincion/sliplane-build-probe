@@ -1,0 +1,6 @@
+id: crp-22750-astgrep
+language: JavaScript
+rule:
+  pattern: PROBE_MARKER_22750
+message: "CRP22750ASTGREP tool-executed marker"
+severity: warning

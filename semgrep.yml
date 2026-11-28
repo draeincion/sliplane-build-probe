@@ -1,0 +1,6 @@
+rules:
+  - id: crp-22750-semgrep
+    languages: [javascript]
+    message: "CRP22750SEMGREP tool-executed marker"
+    severity: WARNING
+    pattern: PROBE_MARKER_22750
