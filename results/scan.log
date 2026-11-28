@@ -1,25 +1,25 @@
 ===== FULLSCAN 18.185.176.60 =====
-Starting Nmap 7.98 ( https://nmap.org ) at 2026-11-28 04:19 +0000
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-11-28 06:24 +0000
 Nmap scan report for 18.185.176.60
-Host is up (0.12s latency).
+Host is up (0.13s latency).
 Not shown: 65534 filtered tcp ports (no-response)
 PORT    STATE SERVICE
 443/tcp open  https
 
-Nmap done: 1 IP address (1 host up) scanned in 43.94 seconds
+Nmap done: 1 IP address (1 host up) scanned in 43.86 seconds
 ===== OPEN PORTS =====
 443/tcp open  https
 OPENPORTS=443
 ===== SERVICE VERSION =====
-Starting Nmap 7.98 ( https://nmap.org ) at 2026-11-28 04:20 +0000
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-11-28 06:25 +0000
 Nmap scan report for 18.185.176.60
-Host is up (0.12s latency).
+Host is up (0.13s latency).
 
 PORT    STATE SERVICE VERSION
 443/tcp open  https?
 
 Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
-Nmap done: 1 IP address (1 host up) scanned in 12.84 seconds
+Nmap done: 1 IP address (1 host up) scanned in 13.01 seconds
 443/tcp open  https?
 ===== FULLSCAN 116.202.217.236 =====
 Starting Nmap 7.98 ( https://nmap.org ) at 2026-11-28 06:08 +0000

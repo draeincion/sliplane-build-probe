@@ -1,8 +1,8 @@
-# Nmap 7.98 scan initiated Sat Nov 28 04:19:26 2026 as: nmap -n -Pn -sS -p- --min-rate 3000 --max-retries 1 -T4 --host-timeout 600s -oN results/full.nmap 18.185.176.60
+# Nmap 7.98 scan initiated Sat Nov 28 06:24:42 2026 as: nmap -n -Pn -sS -p- --min-rate 3000 --max-retries 1 -T4 --host-timeout 600s -oN results/full.nmap 18.185.176.60
 Nmap scan report for 18.185.176.60
-Host is up (0.12s latency).
+Host is up (0.13s latency).
 Not shown: 65534 filtered tcp ports (no-response)
 PORT    STATE SERVICE
 443/tcp open  https
 
-# Nmap done at Sat Nov 28 04:20:10 2026 -- 1 IP address (1 host up) scanned in 43.94 seconds
+# Nmap done at Sat Nov 28 06:25:26 2026 -- 1 IP address (1 host up) scanned in 43.86 seconds

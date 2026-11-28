@@ -1,6 +1,6 @@
-# Nmap 7.98 scan initiated Sat Nov 28 04:20:23 2026 as: nmap -n -Pn -sT -p 80,443,445,88,389,636,3268,3269,3389,5985,5986,49443,47001,135,139,9389,464,593 --script smb-os-discovery,smb2-security-mode,smb-security-mode,smb2-capabilities,rdp-ntlm-info,rdp-enum-encryption,http-ntlm-info,ldap-rootdse --script-timeout 20s -oN results/scripts.nmap 18.185.176.60
+# Nmap 7.98 scan initiated Sat Nov 28 06:25:39 2026 as: nmap -n -Pn -sT -p 80,443,445,88,389,636,3268,3269,3389,5985,5986,49443,47001,135,139,9389,464,593 --script smb-os-discovery,smb2-security-mode,smb-security-mode,smb2-capabilities,rdp-ntlm-info,rdp-enum-encryption,http-ntlm-info,ldap-rootdse --script-timeout 20s -oN results/scripts.nmap 18.185.176.60
 Nmap scan report for 18.185.176.60
-Host is up (0.12s latency).
+Host is up (0.13s latency).
 
 PORT      STATE    SERVICE
 80/tcp    filtered http
@@ -22,4 +22,4 @@ PORT      STATE    SERVICE
 47001/tcp filtered winrm
 49443/tcp filtered unknown
 
-# Nmap done at Sat Nov 28 04:20:26 2026 -- 1 IP address (1 host up) scanned in 3.75 seconds
+# Nmap done at Sat Nov 28 06:25:43 2026 -- 1 IP address (1 host up) scanned in 4.05 seconds

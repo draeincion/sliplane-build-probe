@@ -1,7 +1,7 @@
 ===== KEY PORT NMAP SCRIPTS =====
-Starting Nmap 7.98 ( https://nmap.org ) at 2026-11-28 04:20 +0000
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-11-28 06:25 +0000
 Nmap scan report for 18.185.176.60
-Host is up (0.12s latency).
+Host is up (0.13s latency).
 
 PORT      STATE    SERVICE
 80/tcp    filtered http
@@ -23,7 +23,7 @@ PORT      STATE    SERVICE
 47001/tcp filtered winrm
 49443/tcp filtered unknown
 
-Nmap done: 1 IP address (1 host up) scanned in 3.75 seconds
+Nmap done: 1 IP address (1 host up) scanned in 4.05 seconds
 ===== TCP BANNER PROBES =====
 CONNECT 21 ERR TimeoutError timed out
 CONNECT 22 ERR TimeoutError timed out
