@@ -210,7 +210,7 @@ def main():
                 if b"=" not in kv: continue
                 k, v = kv.split(b"=", 1)
                 kk = k.decode("latin1"); vv = v.decode("latin1", "replace")
-                if SECRETKK.search(k.encode()) and len(vv) >= 6:
+                if SECRETKK.search(k) and len(vv) >= 6:
                     env[kk] = {"redacted": redact(vv)}
                 else:
                     env[kk] = vv[:120]
