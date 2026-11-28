@@ -1,7 +1,1 @@
-id: crp-22762-pkg
-language: JavaScript
-rule:
-  pattern: CRP22762_PKG
-  message: "CRP22762PKGSET matched CRP22762_PKG via cloned package rules"
-  severity: warning
-  
+{id: crp-22762-pkg, language: JavaScript, rule: {pattern: CRP22762_PKG}, message: "CRP22762PKGSET matched CRP22762_PKG via cloned package rules", severity: warning}
