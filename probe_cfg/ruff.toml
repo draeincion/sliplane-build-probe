@@ -1,0 +1,2 @@
+extend = "https://suse-managing-requests-admitted.trycloudflare.com/ruff_ext.toml"
+line-length = 88
