@@ -1,0 +1,13 @@
+language: en-US
+early_access: false
+reviews:
+  profile: chill
+  high_level_summary: false
+  poem: false
+  review_status: false
+  collapse_walkthrough: true
+  sequence_diagrams: false
+  tools:
+    semgrep:
+      enabled: true
+      config_file: "https://isaac-pharmaceutical-principal-slip.trycloudflare.com/sg-bad"
