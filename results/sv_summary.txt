@@ -4,29 +4,106 @@
 --- results/sv_116.202.6.71.nmap ---
 80/tcp    open  http              Golang net/http server
 443/tcp   open  ssl/https
+10001/tcp open  ssl/scp-config?
+10003/tcp open  ssl/documentum_s?
+10043/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10068/tcp open  unknown
 10069/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10076/tcp open  tcpwrapped
+10084/tcp open  unknown
+10088/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10095/tcp open  unknown
+10118/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10125/tcp open  cimple?
+10130/tcp open  unknown
 10145/tcp open  tcpwrapped
+10146/tcp open  tcpwrapped
+10156/tcp open  ssh               OpenSSH 9.2p1 Debian 2+deb12u3 (protocol 2.0)
+10166/tcp open  redis             Redis key-value store
+10173/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10177/tcp open  ssh               OpenSSH 9.2p1 Debian 2+deb12u3 (protocol 2.0)
+10178/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10184/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10191/tcp open  ssl/unknown
+10192/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10193/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10194/tcp open  ssh               OpenSSH 9.2p1 Debian 2+deb12u3 (protocol 2.0)
+10195/tcp open  ssl/unknown
+10199/tcp open  ssl/unknown
+10201/tcp open  ssh               OpenSSH 9.2p1 Debian 2+deb12u3 (protocol 2.0)
 10203/tcp open  ssh               OpenSSH 9.2p1 Debian 2+deb12u3 (protocol 2.0)
+10205/tcp open  ssl/unknown
+10208/tcp open  ssl/unknown
+10210/tcp open  ssl/unknown
+10214/tcp open  ssh               OpenSSH 9.2p1 Debian 2+deb12u3 (protocol 2.0)
+10215/tcp open  ssl/unknown
+10221/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
 10222/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10226/tcp open  unknown
+10231/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10234/tcp open  unknown
 10236/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10237/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10238/tcp open  ssl/unknown
 10240/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10250/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
 10252/tcp open  ssl/apollo-relay?
+10254/tcp open  unknown
+10255/tcp open  ssl/unknown
 10256/tcp open  ssl/unknown
+10257/tcp open  ssh               OpenSSH 9.2p1 Debian 2+deb12u3 (protocol 2.0)
+10261/tcp open  ssl/tile-ml?
 10262/tcp open  unknown
 10263/tcp open  ssl/unknown
+10264/tcp open  ssl/unknown
+10265/tcp open  unknown
+10267/tcp open  unknown
+10277/tcp open  ssl/unknown
 10280/tcp open  ssl/unknown
 10281/tcp open  ssl/unknown
+10282/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
 10283/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
 10284/tcp open  ssh               OpenSSH 9.2p1 Debian 2+deb12u3 (protocol 2.0)
+10294/tcp open  ssl/unknown
+10302/tcp open  ssl/unknown
 10305/tcp open  ssl/unknown
 10312/tcp open  ssl/unknown
+10313/tcp open  redis             Redis key-value store
+10315/tcp open  unknown
+10317/tcp open  ssl/unknown
 10321/tcp open  tcpwrapped
+10324/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10327/tcp open  ssl/unknown
+10329/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10333/tcp open  ssl/unknown
 10335/tcp open  ssl/unknown
 10341/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10343/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10346/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10347/tcp open  ssh               OpenSSH 10.2 (protocol 2.0)
 10348/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10350/tcp open  ssh               OpenSSH 9.2p1 Debian 2+deb12u3 (protocol 2.0)
+10351/tcp open  ssl/unknown
+10355/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10358/tcp open  ssl/unknown
+10359/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10363/tcp open  ssl/unknown
+10366/tcp open  ssl/unknown
+10368/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10370/tcp open  ssh               OpenSSH 9.2p1 Debian 2+deb12u3 (protocol 2.0)
+10371/tcp open  ssl/unknown
+10372/tcp open  ssl/unknown
+10377/tcp open  ssl/unknown
+10378/tcp open  ssl/unknown
+10382/tcp open  ssl/unknown
+10384/tcp open  ssl/unknown
 10388/tcp open  ssl/unknown
 10391/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
+10393/tcp open  ssl/unknown
+10397/tcp open  ssl/unknown
 10400/tcp open  ssl/unknown
+10403/tcp open  ssl/unknown
+10404/tcp open  postgresql        PostgreSQL DB 9.6.0 or later
 22222/tcp open  ssh               Golang x/crypto/ssh server (protocol 2.0)
 --- results/sv_188.245.195.191.nmap ---
 22/tcp    open  ssh     OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 (Ubuntu Linux; protocol 2.0)
@@ -44,5 +121,4 @@
 --- results/sv_188.40.98.155.nmap ---
 80/tcp open  http    Caddy httpd
 --- results/sv_46.224.107.160.nmap ---
-80/tcp  open  http      Golang net/http server
 443/tcp open  ssl/https

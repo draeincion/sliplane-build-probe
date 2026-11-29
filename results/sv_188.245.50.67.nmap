@@ -1,6 +1,6 @@
-# Nmap 7.98 scan initiated Sat Nov 28 04:25:42 2026 as: nmap -sV -Pn -n -p 80,443 --version-intensity 7 --script=banner -oN results/sv_188.245.50.67.nmap 188.245.50.67
+# Nmap 7.98 scan initiated Sun Nov 29 01:12:25 2026 as: nmap -sV -Pn -n -p 80,443 --version-intensity 7 --script=banner -oN results/sv_188.245.50.67.nmap 188.245.50.67
 Nmap scan report for 188.245.50.67
-Host is up (0.80s latency).
+Host is up (0.094s latency).
 
 PORT    STATE SERVICE   VERSION
 80/tcp  open  http      Golang net/http server
@@ -9,7 +9,7 @@ PORT    STATE SERVICE   VERSION
 |     HTTP/1.0 301 Moved Permanently
 |     Content-Type: text/html; charset=utf-8
 |     Location: https:///nice%20ports%2C/Tri%6Eity.txt%2ebak
-|     Date: Sat, 28 Nov 2026 04:25:50 GMT
+|     Date: Sun, 29 Nov 2026 01:12:32 GMT
 |     Content-Length: 79
 |     href="https:///nice%20ports%2C/Tri%6Eity.txt%2ebak">Moved Permanently</a>.
 |   GenericLines, Help, LPDString, RTSPRequest, SIPOptions, SSLSessionReq, Socks5: 
@@ -21,13 +21,13 @@ PORT    STATE SERVICE   VERSION
 |     HTTP/1.0 301 Moved Permanently
 |     Content-Type: text/html; charset=utf-8
 |     Location: https:///
-|     Date: Sat, 28 Nov 2026 04:25:49 GMT
+|     Date: Sun, 29 Nov 2026 01:12:31 GMT
 |     Content-Length: 44
 |     href="https:///">Moved Permanently</a>.
 |   HTTPOptions: 
 |     HTTP/1.0 301 Moved Permanently
 |     Location: https:///
-|     Date: Sat, 28 Nov 2026 04:25:49 GMT
+|     Date: Sun, 29 Nov 2026 01:12:31 GMT
 |     Content-Length: 0
 |   OfficeScan: 
 |     HTTP/1.1 400 Bad Request: missing required Host header
@@ -36,19 +36,19 @@ PORT    STATE SERVICE   VERSION
 |_    Request: missing required Host header
 443/tcp open  ssl/https
 1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
-SF-Port80-TCP:V=7.98%I=7%D=11/28%Time=6B0A57CD%P=x86_64-pc-linux-gnu%r(Get
+SF-Port80-TCP:V=7.98%I=7%D=11/29%Time=6B0B7BFF%P=x86_64-pc-linux-gnu%r(Get
 SF:Request,C4,"HTTP/1\.0\x20301\x20Moved\x20Permanently\r\nContent-Type:\x
-SF:20text/html;\x20charset=utf-8\r\nLocation:\x20https:///\r\nDate:\x20Sat
-SF:,\x2028\x20Nov\x202026\x2004:25:49\x20GMT\r\nContent-Length:\x2044\r\n\
+SF:20text/html;\x20charset=utf-8\r\nLocation:\x20https:///\r\nDate:\x20Sun
+SF:,\x2029\x20Nov\x202026\x2001:12:31\x20GMT\r\nContent-Length:\x2044\r\n\
 SF:r\n<a\x20href=\"https:///\">Moved\x20Permanently</a>\.\n\n")%r(HTTPOpti
 SF:ons,6F,"HTTP/1\.0\x20301\x20Moved\x20Permanently\r\nLocation:\x20https:
-SF:///\r\nDate:\x20Sat,\x2028\x20Nov\x202026\x2004:25:49\x20GMT\r\nContent
+SF:///\r\nDate:\x20Sun,\x2029\x20Nov\x202026\x2001:12:31\x20GMT\r\nContent
 SF:-Length:\x200\r\n\r\n")%r(RTSPRequest,67,"HTTP/1\.1\x20400\x20Bad\x20Re
 SF:quest\r\nContent-Type:\x20text/plain;\x20charset=utf-8\r\nConnection:\x
 SF:20close\r\n\r\n400\x20Bad\x20Request")%r(FourOhFourRequest,10A,"HTTP/1\
 SF:.0\x20301\x20Moved\x20Permanently\r\nContent-Type:\x20text/html;\x20cha
 SF:rset=utf-8\r\nLocation:\x20https:///nice%20ports%2C/Tri%6Eity\.txt%2eba
-SF:k\r\nDate:\x20Sat,\x2028\x20Nov\x202026\x2004:25:50\x20GMT\r\nContent-L
+SF:k\r\nDate:\x20Sun,\x2029\x20Nov\x202026\x2001:12:32\x20GMT\r\nContent-L
 SF:ength:\x2079\r\n\r\n<a\x20href=\"https:///nice%20ports%2C/Tri%6Eity\.tx
 SF:t%2ebak\">Moved\x20Permanently</a>\.\n\n")%r(GenericLines,67,"HTTP/1\.1
 SF:\x20400\x20Bad\x20Request\r\nContent-Type:\x20text/plain;\x20charset=ut
@@ -70,4 +70,4 @@ SF:ose\r\n\r\n400\x20Bad\x20Request:\x20missing\x20required\x20Host\x20hea
 SF:der");
 
 Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
-# Nmap done at Sat Nov 28 04:26:24 2026 -- 1 IP address (1 host up) scanned in 42.14 seconds
+# Nmap done at Sun Nov 29 01:13:04 2026 -- 1 IP address (1 host up) scanned in 39.82 seconds
