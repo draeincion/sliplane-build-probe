@@ -1,6 +1,6 @@
-# Nmap 7.98 scan initiated Sat Nov 28 06:21:36 2026 as: nmap -n -Pn -sT -sV --version-light --max-retries 1 --host-timeout 180s -p 80,443,10001,10043,10068,10069,10076,10084,10088,10095,10118,10125,10130,10145,10146,10156,10166,10173,10177,10178,10184,10191,10192,10193,10194,10195,10199,10201,10203,10205,10208,10210,10214,10215,10221,10222,10226,10231,10234,10236,10237,10238,10240,10250,10252,10254,10255,10256,10257,10261,10262,10263,10264,10265,10267,10277,10280,10281,10282,10283,10284,10294,10302,10305,10312,10313,10315,10317,10321,10324,10327,10329,10333,10335,10341,10343,10346,10347,10348,10350,10351,10355,10358,10359,10363,10366,10368,10370,10371,10372,10377,10378,10382,10384,10388,10391,10393,10397,10400,10403,10404,22222 -oN results/116.202.6.71.sv 116.202.6.71
+# Nmap 7.98 scan initiated Sun Nov 29 00:09:21 2026 as: nmap -n -Pn -sT -sV --version-light --max-retries 1 --host-timeout 240s -p 80,443,10001,10043,10068,10069,10076,10084,10088,10095,10118,10125,10130,10145,10146,10156,10166,10173,10177,10178,10184,10191,10192,10193,10194,10195,10199,10201,10203,10205,10208,10210,10214,10215,10221,10222,10226,10231,10234,10236,10237,10238,10240,10250,10252,10254,10255,10256,10257,10261,10262,10263,10264,10265,10267,10277,10280,10281,10282,10283,10284,10294,10302,10305,10312,10313,10315,10317,10321,10324,10327,10329,10333,10335,10341,10343,10346,10347,10348,10350,10351,10355,10358,10359,10363,10366,10368,10370,10371,10372,10377,10378,10382,10384,10388,10391,10393,10397,10400,10403,10404,22222 -oN results/116.202.6.71.sv 116.202.6.71
 Nmap scan report for 116.202.6.71
-Host is up (0.17s latency).
+Host is up (0.10s latency).
 
 PORT      STATE SERVICE           VERSION
 80/tcp    open  http              Golang net/http server
@@ -107,13 +107,13 @@ PORT      STATE SERVICE           VERSION
 22222/tcp open  ssh               Golang x/crypto/ssh server (protocol 2.0)
 6 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
 ==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
-SF-Port10095-TCP:V=7.98%I=2%D=11/28%Time=6B0A72FD%P=x86_64-pc-linux-gnu%r(
+SF-Port10095-TCP:V=7.98%I=2%D=11/29%Time=6B0B6D3E%P=x86_64-pc-linux-gnu%r(
 SF:GetRequest,30B3,"HTTP/1\.1\x20200\x20OK\r\nAccept-Ranges:\x20bytes\r\nC
 SF:ache-Control:\x20public,\x20max-age=86400\r\nLast-Modified:\x20Sun,\x20
 SF:03\x20May\x202026\x2013:20:47\x20GMT\r\nETag:\x20W/\"2f8c-19dedffa6ed\"
 SF:\r\nContent-Type:\x20text/html;\x20charset=utf-8\r\nContent-Length:\x20
-SF:12172\r\nVary:\x20Accept-Encoding\r\nDate:\x20Sat,\x2028\x20Nov\x202026
-SF:\x2006:21:49\x20GMT\r\nConnection:\x20close\r\n\r\n<!DOCTYPE\x20html>\n
+SF:12172\r\nVary:\x20Accept-Encoding\r\nDate:\x20Sun,\x2029\x20Nov\x202026
+SF:\x2000:09:33\x20GMT\r\nConnection:\x20close\r\n\r\n<!DOCTYPE\x20html>\n
 SF:<html\x20lang=\"en\">\n\t<head>\n\t\t<script\x20type=\"module\"\x20cros
 SF:sorigin\x20src=\"/assets/polyfills-DTT6QeZ2\.js\"></script>\n\n\t\t<met
 SF:a\x20charset=\"utf-8\"\x20/>\n\t\t<meta\x20http-equiv=\"X-UA-Compatible
@@ -128,22 +128,22 @@ SF:tic/base-")%r(SSLSessionReq,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nC
 SF:onnection:\x20close\r\n\r\n")%r(TLSSessionReq,2F,"HTTP/1\.1\x20400\x20B
 SF:ad\x20Request\r\nConnection:\x20close\r\n\r\n");
 ==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
-SF-Port10238-TCP:V=7.98%T=SSL%I=2%D=11/28%Time=6B0A7313%P=x86_64-pc-linux-
+SF-Port10238-TCP:V=7.98%T=SSL%I=2%D=11/29%Time=6B0B6D51%P=x86_64-pc-linux-
 SF:gnu%r(GetRequest,1C0,"HTTP/1\.1\x20404\x20Not\x20Found\r\nX-Request-Id:
-SF:\x20f17a2790-082b-4c06-837b-ba551a32b301\r\nCache-Control:\x20no-store\
+SF:\x20fb58af76-5717-4236-899a-f85f421419ca\r\nCache-Control:\x20no-store\
 SF:r\nX-Content-Type-Options:\x20nosniff\r\nStrict-Transport-Security:\x20
 SF:max-age=31536000\r\nContent-Type:\x20application/json;\x20charset=utf-8
-SF:\r\nContent-Length:\x20143\r\nDate:\x20Sat,\x2028\x20Nov\x202026\x2006:
-SF:22:10\x20GMT\r\nConnection:\x20close\r\n\r\n{\"error\":{\"code\":\"not_
-SF:found\",\"message\":\"Not\x20found\",\"requestId\":\"f17a2790-082b-4c06
-SF:-837b-ba551a32b301\",\"retryAfterSeconds\":null,\"details\":null}}");
+SF:\r\nContent-Length:\x20143\r\nDate:\x20Sun,\x2029\x20Nov\x202026\x2000:
+SF:09:53\x20GMT\r\nConnection:\x20close\r\n\r\n{\"error\":{\"code\":\"not_
+SF:found\",\"message\":\"Not\x20found\",\"requestId\":\"fb58af76-5717-4236
+SF:-899a-f85f421419ca\",\"retryAfterSeconds\":null,\"details\":null}}");
 ==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
-SF-Port10254-TCP:V=7.98%I=2%D=11/28%Time=6B0A730A%P=x86_64-pc-linux-gnu%r(
-SF:GetRequest,1560,"HTTP/1\.1\x20200\x20OK\r\nAccept-Ranges:\x20bytes\r\nC
+SF-Port10254-TCP:V=7.98%I=2%D=11/29%Time=6B0B6D49%P=x86_64-pc-linux-gnu%r(
+SF:GetRequest,3570,"HTTP/1\.1\x20200\x20OK\r\nAccept-Ranges:\x20bytes\r\nC
 SF:ache-Control:\x20public,\x20max-age=0\r\nLast-Modified:\x20Wed,\x2014\x
 SF:20Oct\x202026\x2004:40:34\x20GMT\r\nETag:\x20W/\"fc3c-1a138b64dd0\"\r\n
 SF:Content-Type:\x20text/html;\x20charset=utf-8\r\nContent-Length:\x206457
-SF:2\r\nDate:\x20Sat,\x2028\x20Nov\x202026\x2006:22:01\x20GMT\r\nConnectio
+SF:2\r\nDate:\x20Sun,\x2029\x20Nov\x202026\x2000:09:45\x20GMT\r\nConnectio
 SF:n:\x20close\r\n\r\n<!DOCTYPE\x20html><html\x20lang=\"de\"><head><meta\x
 SF:20charset=\"utf-8\"><meta\x20name=\"viewport\"\x20content=\"width=devic
 SF:e-width,\x20initial-scale=1\"><title>Mixing\x20&amp;\x20Mastering\x20\[
@@ -160,13 +160,13 @@ SF:Req,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\r\n\
 SF:r\n")%r(TLSSessionReq,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnect
 SF:ion:\x20close\r\n\r\n");
 ==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
-SF-Port10262-TCP:V=7.98%I=2%D=11/28%Time=6B0A730C%P=x86_64-pc-linux-gnu%r(
+SF-Port10262-TCP:V=7.98%I=2%D=11/29%Time=6B0B6D4C%P=x86_64-pc-linux-gnu%r(
 SF:GetRequest,3570,"HTTP/1\.1\x20200\x20OK\r\nAccept-Ranges:\x20bytes\r\nC
 SF:ache-Control:\x20public,\x20max-age=86400\r\nLast-Modified:\x20Sat,\x20
 SF:14\x20Nov\x202026\x2016:45:14\x20GMT\r\nETag:\x20W/\"5fa7-1a1daf2e89c\"
 SF:\r\nContent-Type:\x20text/html;\x20charset=utf-8\r\nContent-Length:\x20
-SF:24487\r\nVary:\x20Accept-Encoding\r\nDate:\x20Sat,\x2028\x20Nov\x202026
-SF:\x2006:22:03\x20GMT\r\nConnection:\x20close\r\n\r\n<!DOCTYPE\x20html>\n
+SF:24487\r\nVary:\x20Accept-Encoding\r\nDate:\x20Sun,\x2029\x20Nov\x202026
+SF:\x2000:09:47\x20GMT\r\nConnection:\x20close\r\n\r\n<!DOCTYPE\x20html>\n
 SF:<html\x20lang=\"en\">\n\t<head>\n\t\t<meta\x20charset=\"utf-8\"\x20/>\n
 SF:\t\t<meta\x20http-equiv=\"X-UA-Compatible\"\x20content=\"IE=edge\"\x20/
 SF:>\n\t\t<meta\x20name=\"viewport\"\x20content=\"width=device-width,initi
@@ -181,7 +181,7 @@ SF:\.js\"\x20t")%r(SSLSessionReq,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\
 SF:nConnection:\x20close\r\n\r\n")%r(TLSSessionReq,2F,"HTTP/1\.1\x20400\x2
 SF:0Bad\x20Request\r\nConnection:\x20close\r\n\r\n");
 ==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
-SF-Port10265-TCP:V=7.98%I=2%D=11/28%Time=6B0A730E%P=x86_64-pc-linux-gnu%r(
+SF-Port10265-TCP:V=7.98%I=2%D=11/29%Time=6B0B6D4D%P=x86_64-pc-linux-gnu%r(
 SF:GetRequest,32F3,"HTTP/1\.1\x20200\x20OK\r\nX-Content-Type-Options:\x20n
 SF:osniff\r\nReferrer-Policy:\x20strict-origin-when-cross-origin\r\nX-Fram
 SF:e-Options:\x20DENY\r\nPermissions-Policy:\x20camera=\(\),\x20microphone
@@ -193,8 +193,8 @@ SF:x20crossorigin=\"\";\x20type=\"font/woff2\",\x20</_next/static/media/ca
 SF:a3a2e1cccd8315-s\.p\.0wgildi0cnwt9\.woff2>;\x20rel=preload;\x20as=\"fon
 SF:t\";\x20crossorigin=\"\";\x20type=\"font/woff2\"\r\nCache-Control:\x20p
 SF:rivate,\x20no-cache,\x20no-store,\x20max-age=0,\x20must-revalidate\r\nC
-SF:ontent-Type:\x20text/html;\x20charset=utf-8\r\nDate:\x20Sat,\x2028\x20N
-SF:ov\x202026\x2006:22:05\x20GMT\r\nConnection:\x20close\r\n\r\n<!DOCTYPE\
+SF:ontent-Type:\x20text/html;\x20charset=utf-8\r\nDate:\x20Sun,\x2029\x20N
+SF:ov\x202026\x2000:09:48\x20GMT\r\nConnection:\x20close\r\n\r\n<!DOCTYPE\
 SF:x20html><html\x20lang=\"de\"\x20class=\"geist_deef94d5-module__Sms4YG__
 SF:variable\x20geist_mono_1bf8cbf6-module__FlyLvG__variable\x20h-full\x20a
 SF:ntialiased\"><head><meta\x20charSet=\"utf-8")%r(SSLSessionReq,2F,"HTTP/
@@ -202,13 +202,13 @@ SF:1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close\r\n\r\n")%r(TLSSe
 SF:ssionReq,2F,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nConnection:\x20close
 SF:\r\n\r\n");
 ==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
-SF-Port10315-TCP:V=7.98%I=2%D=11/28%Time=6B0A7313%P=x86_64-pc-linux-gnu%r(
+SF-Port10315-TCP:V=7.98%I=2%D=11/29%Time=6B0B6D52%P=x86_64-pc-linux-gnu%r(
 SF:GetRequest,3570,"HTTP/1\.1\x20200\x20OK\r\nAccept-Ranges:\x20bytes\r\nC
 SF:ache-Control:\x20public,\x20max-age=86400\r\nLast-Modified:\x20Sat,\x20
 SF:14\x20Nov\x202026\x2016:52:49\x20GMT\r\nETag:\x20W/\"5fa7-1a1daf9d92d\"
 SF:\r\nContent-Type:\x20text/html;\x20charset=utf-8\r\nContent-Length:\x20
-SF:24487\r\nVary:\x20Accept-Encoding\r\nDate:\x20Sat,\x2028\x20Nov\x202026
-SF:\x2006:22:11\x20GMT\r\nConnection:\x20close\r\n\r\n<!DOCTYPE\x20html>\n
+SF:24487\r\nVary:\x20Accept-Encoding\r\nDate:\x20Sun,\x2029\x20Nov\x202026
+SF:\x2000:09:53\x20GMT\r\nConnection:\x20close\r\n\r\n<!DOCTYPE\x20html>\n
 SF:<html\x20lang=\"en\">\n\t<head>\n\t\t<meta\x20charset=\"utf-8\"\x20/>\n
 SF:\t\t<meta\x20http-equiv=\"X-UA-Compatible\"\x20content=\"IE=edge\"\x20/
 SF:>\n\t\t<meta\x20name=\"viewport\"\x20content=\"width=device-width,initi
@@ -225,4 +225,4 @@ SF:0Bad\x20Request\r\nConnection:\x20close\r\n\r\n");
 Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
 
 Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
-# Nmap done at Sat Nov 28 06:22:26 2026 -- 1 IP address (1 host up) scanned in 50.12 seconds
+# Nmap done at Sun Nov 29 00:10:07 2026 -- 1 IP address (1 host up) scanned in 46.62 seconds
