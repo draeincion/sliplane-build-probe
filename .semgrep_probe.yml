@@ -1,0 +1,6 @@
+rules:
+  - id: probe-local-semgrep-LCTL
+    languages: [python]
+    message: PROBE_LOCAL_SEMGREP_HIT_LCTL
+    severity: WARNING
+    pattern: print(...)
