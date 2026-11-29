@@ -1,6 +1,6 @@
-# Nmap 7.98 scan initiated Sat Nov 28 06:23:17 2026 as: nmap -n -Pn -sT -sV --version-light --max-retries 1 --host-timeout 180s -p 22,80,443,5432,22222 -oN results/46.224.50.160.sv 46.224.50.160
+# Nmap 7.98 scan initiated Sun Nov 29 02:24:56 2026 as: nmap -n -Pn -sT -sV --version-light --max-retries 1 --host-timeout 240s -p 22,80,443,5432,22222 -oN results/46.224.50.160.sv 46.224.50.160
 Nmap scan report for 46.224.50.160
-Host is up (0.15s latency).
+Host is up (0.12s latency).
 
 PORT      STATE SERVICE    VERSION
 22/tcp    open  ssh        OpenSSH 8.9p1 Ubuntu 3ubuntu0.18 (Ubuntu Linux; protocol 2.0)
@@ -11,4 +11,4 @@ PORT      STATE SERVICE    VERSION
 Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
 
 Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
-# Nmap done at Sat Nov 28 06:23:25 2026 -- 1 IP address (1 host up) scanned in 7.22 seconds
+# Nmap done at Sun Nov 29 02:25:03 2026 -- 1 IP address (1 host up) scanned in 7.03 seconds
