@@ -1,9 +1,9 @@
 ##### resolver 8.8.8.8
 -- big-picture.com
-   A 52.84.158.30
-   A 52.84.158.107
-   A 52.84.158.70
-   A 52.84.158.54
+   A 18.160.249.127
+   A 18.160.249.94
+   A 18.160.249.99
+   A 18.160.249.69
 -- mgmt.big-picture.com
 -- dc.big-picture.com
 -- dc1.big-picture.com
@@ -18,18 +18,112 @@
    A autodiscover.outlook.cloud.microsoft.
    A acdcatm.autodiscover.mira.tm.svc.cloud.microsoft.
    A autod.ms-acdc-autod.office.com.
-   A 52.96.113.184
-   A 52.96.113.152
-   A 52.96.113.200
-   A 52.96.121.56
+   A 40.99.168.200
+   A 40.97.23.25
+   A 40.97.22.0
+   A 40.97.32.55
    AAAA autodiscover.outlook.com.
    AAAA autodiscover.outlook.cloud.microsoft.
    AAAA acdcatm.autodiscover.mira.tm.svc.cloud.microsoft.
    AAAA autod.ms-acdc-autod.office.com.
-   AAAA 2603:1036:308:281b::8
-   AAAA 2603:1036:308:2818::8
-   AAAA 2603:1036:308:2825::8
-   AAAA 2603:1036:308:2823::8
+   AAAA 2603:1036:304:2850::8
+   AAAA 2603:1036:304:83c::8
+   AAAA 2603:1036:304:838::8
+   AAAA 2603:1036:304:83e::8
+   CNAME autodiscover.outlook.com.
+-- enterpriseregistration.big-picture.com
+   A enterpriseregistration.microsoftonline.de.
+   A dne.prdbf.adrs.msidentity.de.
+   A 51.5.147.141
+   AAAA enterpriseregistration.microsoftonline.de.
+   AAAA dne.prdbf.adrs.msidentity.de.
+   CNAME enterpriseregistration.microsoftonline.de.
+-- enterpriseenrollment.big-picture.com
+   A enterpriseenrollment.manage.microsoft.com.
+   A manage-pe.trafficmanager.net.
+   A pexsucpna03.centralus.cloudapp.azure.com.
+   A 52.182.141.192
+   AAAA enterpriseenrollment.manage.microsoft.com.
+   AAAA manage-pe.trafficmanager.net.
+   AAAA pexsucpna03.centralus.cloudapp.azure.com.
+   CNAME enterpriseenrollment.manage.microsoft.com.
+-- sts.big-picture.com
+   A 18.185.176.60
+-- vpn.big-picture.com
+-- mail.big-picture.com
+-- SRV _ldap._tcp.big-picture.com
+   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 37399
+-- SRV _ldap._tcp.dc._msdcs.big-picture.com
+   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 1591
+-- SRV _kerberos._tcp.big-picture.com
+   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 49930
+-- SRV _kerberos._udp.big-picture.com
+   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 25189
+-- SRV _kerberos._tcp.dc._msdcs.big-picture.com
+   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 53957
+-- SRV _kpasswd._tcp.big-picture.com
+   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 61996
+-- SRV _gc._tcp.big-picture.com
+   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 6356
+-- SRV _ldap._tcp.Default-First-Site-Name._sites.big-picture.com
+   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 40876
+-- SRV _kerberos._tcp.Default-First-Site-Name._sites.big-picture.com
+   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 10650
+-- SRV _autodiscover._tcp.big-picture.com
+   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 28623
+-- SRV _sip._tls.big-picture.com
+   SRV 100 1 443 sipdir.online.lync.com.
+   ;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 12257
+-- NS
+ns-975.awsdns-57.net.
+ns-138.awsdns-17.com.
+ns-1386.awsdns-45.org.
+ns-1946.awsdns-51.co.uk.
+-- MX
+0 bigpicture-com0i.mail.protection.outlook.com.
+-- TXT
+"cursor-domain-verification-xyc60w=ymQfixtsg8oSmkKVFA6QQp3i7"
+"twilio-domain-verification=6581e8f1a1a8a6cbd5c0ec3d48db51de"
+"google-site-verification=EKMoXqGaaNTNBa8CVACQQvi99p5XbJKdPAOtT5L3lew"
+"google-site-verification=KV6i8AFwIMDE3pgPNG5YIjtH9jE4uYMt5pOwDSDTNps"
+"MS=ms27023914"
+"v=spf1 include:amazonses.com include:spf.protection.outlook.com -all"
+"apple-domain-verification=w3eWlxrw8t5vKnc6"
+"slack-domain-verification=9ttja2ABOFcHJuiBj6NuCPQuwoGFb5MfjPHRlKXo"
+"atlassian-domain-verification=myRdHBr/RvVlQ56KALs4w6Hwio2262mgf6QLhSR7FBaVqHCAO35ZkxkSHKpM5Wjy"
+"atlassian-sending-domain-verification=45cee137-a91c-4153-b055-1bec34d73119"
+##### resolver 1.1.1.1
+-- big-picture.com
+   A 18.160.102.125
+   A 18.160.102.48
+   A 18.160.102.80
+   A 18.160.102.112
+-- mgmt.big-picture.com
+-- dc.big-picture.com
+-- dc1.big-picture.com
+-- ad.big-picture.com
+-- ldap.big-picture.com
+   A 10.0.55.189
+   A 10.0.33.15
+-- ldaps.big-picture.com
+-- adfs.big-picture.com
+-- autodiscover.big-picture.com
+   A autodiscover.outlook.com.
+   A autodiscover.outlook.cloud.microsoft.
+   A acdcatm.autodiscover.mira.tm.svc.cloud.microsoft.
+   A autod.ms-acdc-autod.office.com.
+   A 52.96.222.216
+   A 52.96.157.56
+   A 52.96.157.72
+   A 52.96.79.248
+   AAAA autodiscover.outlook.com.
+   AAAA autodiscover.outlook.cloud.microsoft.
+   AAAA acdcatm.autodiscover.mira.tm.svc.cloud.microsoft.
+   AAAA autod.ms-acdc-autod.office.com.
+   AAAA 2603:1036:304:806::8
+   AAAA 2603:1036:304:85f::8
+   AAAA 2603:1036:304:81d::8
+   AAAA 2603:1036:304:83e::8
    CNAME autodiscover.outlook.com.
 -- enterpriseregistration.big-picture.com
    A enterpriseregistration.microsoftonline.de.
@@ -52,122 +146,28 @@
 -- vpn.big-picture.com
 -- mail.big-picture.com
 -- SRV _ldap._tcp.big-picture.com
-   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 38535
+   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 49126
 -- SRV _ldap._tcp.dc._msdcs.big-picture.com
-   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 18878
+   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 60353
 -- SRV _kerberos._tcp.big-picture.com
-   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 8531
+   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 12330
 -- SRV _kerberos._udp.big-picture.com
-   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 48978
+   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 13646
 -- SRV _kerberos._tcp.dc._msdcs.big-picture.com
-   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 59720
+   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 16591
 -- SRV _kpasswd._tcp.big-picture.com
-   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 63310
+   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 58962
 -- SRV _gc._tcp.big-picture.com
-   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 30447
+   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 46233
 -- SRV _ldap._tcp.Default-First-Site-Name._sites.big-picture.com
-   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 39121
+   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 23234
 -- SRV _kerberos._tcp.Default-First-Site-Name._sites.big-picture.com
-   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 3393
+   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 36786
 -- SRV _autodiscover._tcp.big-picture.com
-   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 39866
+   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 12326
 -- SRV _sip._tls.big-picture.com
    SRV 100 1 443 sipdir.online.lync.com.
-   ;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 6671
--- NS
-ns-1386.awsdns-45.org.
-ns-138.awsdns-17.com.
-ns-975.awsdns-57.net.
-ns-1946.awsdns-51.co.uk.
--- MX
-0 bigpicture-com0i.mail.protection.outlook.com.
--- TXT
-"slack-domain-verification=9ttja2ABOFcHJuiBj6NuCPQuwoGFb5MfjPHRlKXo"
-"twilio-domain-verification=6581e8f1a1a8a6cbd5c0ec3d48db51de"
-"atlassian-sending-domain-verification=45cee137-a91c-4153-b055-1bec34d73119"
-"cursor-domain-verification-xyc60w=ymQfixtsg8oSmkKVFA6QQp3i7"
-"v=spf1 include:amazonses.com include:spf.protection.outlook.com -all"
-"google-site-verification=EKMoXqGaaNTNBa8CVACQQvi99p5XbJKdPAOtT5L3lew"
-"google-site-verification=KV6i8AFwIMDE3pgPNG5YIjtH9jE4uYMt5pOwDSDTNps"
-"atlassian-domain-verification=myRdHBr/RvVlQ56KALs4w6Hwio2262mgf6QLhSR7FBaVqHCAO35ZkxkSHKpM5Wjy"
-"MS=ms27023914"
-"apple-domain-verification=w3eWlxrw8t5vKnc6"
-##### resolver 1.1.1.1
--- big-picture.com
-   A 52.84.158.70
-   A 52.84.158.107
-   A 52.84.158.30
-   A 52.84.158.54
--- mgmt.big-picture.com
--- dc.big-picture.com
--- dc1.big-picture.com
--- ad.big-picture.com
--- ldap.big-picture.com
-   A 10.0.33.15
-   A 10.0.55.189
--- ldaps.big-picture.com
--- adfs.big-picture.com
--- autodiscover.big-picture.com
-   A autodiscover.outlook.com.
-   A autodiscover.outlook.cloud.microsoft.
-   A acdcatm.autodiscover.mira.tm.svc.cloud.microsoft.
-   A autod.ms-acdc-autod.office.com.
-   A 52.96.119.104
-   A 52.96.166.72
-   A 52.96.164.216
-   A 52.96.121.40
-   AAAA autodiscover.outlook.com.
-   AAAA autodiscover.outlook.cloud.microsoft.
-   AAAA acdcatm.autodiscover.mira.tm.svc.cloud.microsoft.
-   AAAA autod.ms-acdc-autod.office.com.
-   AAAA 2603:1036:308:2817::8
-   AAAA 2603:1036:308:2827::8
-   AAAA 2603:1036:308:200f::8
-   AAAA 2603:1036:308:282c::8
-   CNAME autodiscover.outlook.com.
--- enterpriseregistration.big-picture.com
-   A enterpriseregistration.microsoftonline.de.
-   A dne.prdbf.adrs.msidentity.de.
-   A 51.5.147.141
-   AAAA enterpriseregistration.microsoftonline.de.
-   AAAA dne.prdbf.adrs.msidentity.de.
-   CNAME enterpriseregistration.microsoftonline.de.
--- enterpriseenrollment.big-picture.com
-   A enterpriseenrollment.manage.microsoft.com.
-   A manage-pe.trafficmanager.net.
-   A pexsucpna01.westus.cloudapp.azure.com.
-   A 20.189.172.161
-   AAAA enterpriseenrollment.manage.microsoft.com.
-   AAAA manage-pe.trafficmanager.net.
-   AAAA pexsucpna03.centralus.cloudapp.azure.com.
-   CNAME enterpriseenrollment.manage.microsoft.com.
--- sts.big-picture.com
-   A 18.185.176.60
--- vpn.big-picture.com
--- mail.big-picture.com
--- SRV _ldap._tcp.big-picture.com
-   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 52058
--- SRV _ldap._tcp.dc._msdcs.big-picture.com
-   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 12060
--- SRV _kerberos._tcp.big-picture.com
-   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 38997
--- SRV _kerberos._udp.big-picture.com
-   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 55890
--- SRV _kerberos._tcp.dc._msdcs.big-picture.com
-   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 58533
--- SRV _kpasswd._tcp.big-picture.com
-   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 12357
--- SRV _gc._tcp.big-picture.com
-   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 47605
--- SRV _ldap._tcp.Default-First-Site-Name._sites.big-picture.com
-   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 49215
--- SRV _kerberos._tcp.Default-First-Site-Name._sites.big-picture.com
-   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 29141
--- SRV _autodiscover._tcp.big-picture.com
-   ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 29215
--- SRV _sip._tls.big-picture.com
-   SRV 100 1 443 sipdir.online.lync.com.
-   ;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 40327
+   ;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 41778
 -- NS
 ns-138.awsdns-17.com.
 ns-1386.awsdns-45.org.
@@ -212,14 +212,6 @@ Country:        DE
   "timezone": "Europe/Berlin",
   "readme": "https://ipinfo.io/missingauth"
 }##### AXFR attempts (non-destructive)
--- ns-1386.awsdns-45.org.
-;; communications error to 205.251.197.106#53: connection reset
-;; Connection to 2600:9000:5305:6a00::1#53(2600:9000:5305:6a00::1) for big-picture.com failed: network unreachable.
-;; no servers could be reached
--- ns-138.awsdns-17.com.
-;; communications error to 205.251.192.138#53: connection reset
-;; Connection to 2600:9000:5300:8a00::1#53(2600:9000:5300:8a00::1) for big-picture.com failed: network unreachable.
-;; no servers could be reached
 -- ns-1946.awsdns-51.co.uk.
 ;; communications error to 205.251.199.154#53: connection reset
 ;; Connection to 2600:9000:5307:9a00::1#53(2600:9000:5307:9a00::1) for big-picture.com failed: network unreachable.
@@ -227,4 +219,12 @@ Country:        DE
 -- ns-975.awsdns-57.net.
 ;; communications error to 205.251.195.207#53: connection reset
 ;; Connection to 2600:9000:5303:cf00::1#53(2600:9000:5303:cf00::1) for big-picture.com failed: network unreachable.
+;; no servers could be reached
+-- ns-138.awsdns-17.com.
+;; communications error to 205.251.192.138#53: connection reset
+;; Connection to 2600:9000:5300:8a00::1#53(2600:9000:5300:8a00::1) for big-picture.com failed: network unreachable.
+;; no servers could be reached
+-- ns-1386.awsdns-45.org.
+;; communications error to 205.251.197.106#53: connection reset
+;; Connection to 2600:9000:5305:6a00::1#53(2600:9000:5305:6a00::1) for big-picture.com failed: network unreachable.
 ;; no servers could be reached
