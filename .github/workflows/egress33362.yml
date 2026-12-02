@@ -1,0 +1,23 @@
+name: egress33362
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: 'bash script to run'
+        required: true
+        type: string
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: setup
+        run: sudo apt-get update -qq >/dev/null 2>&1 || true
+      - name: run
+        env:
+          SCRIPT: ${{ inputs.script }}
+        run: |
+          echo "=== runner ip ==="
+          curl -s --max-time 10 https://api.ipify.org; echo
+          printf '%s\n' "$SCRIPT" > /tmp/s.sh
+          bash /tmp/s.sh 2>&1
