@@ -1,9 +1,0 @@
-# Nmap 7.98 scan initiated Sun Nov 29 01:09:52 2026 as: nmap -sS -p- -T4 --min-rate 3000 -Pn -n --open -oN results/full_46.224.107.160.nmap 46.224.107.160
-Nmap scan report for 46.224.107.160
-Host is up (0.100s latency).
-Not shown: 65452 filtered tcp ports (no-response), 82 closed tcp ports (reset)
-Some closed ports may be reported as filtered due to --defeat-rst-ratelimit
-PORT    STATE SERVICE
-443/tcp open  https
-
-# Nmap done at Sun Nov 29 01:10:36 2026 -- 1 IP address (1 host up) scanned in 43.92 seconds
